@@ -13,6 +13,7 @@ public class Subscriber2 {
 
 
     public static void main(String args[]){
+
         ApplicationContext context = new ClassPathXmlApplicationContext("subscriber2.xml");
         PortfolioManager portfolioManager = (PortfolioManager) context.getBean("portfolioManager");
 
