@@ -9,6 +9,7 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
 public class Subscriber1 implements PortfolioListener {
+
     //Single threaded. It is simplified to do the demo only, it needs more dedicate settings for production delivery.
     ExecutorService executorService = Executors.newFixedThreadPool(1);
 
